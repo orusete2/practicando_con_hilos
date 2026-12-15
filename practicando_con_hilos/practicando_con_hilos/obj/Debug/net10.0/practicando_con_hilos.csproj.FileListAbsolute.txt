@@ -1,0 +1,17 @@
+C:\Users\marcorus1807\Documents\GitHub\practicando_con_hilos\practicando_con_hilos\practicando_con_hilos\bin\Debug\net10.0\practicando_con_hilos.exe
+C:\Users\marcorus1807\Documents\GitHub\practicando_con_hilos\practicando_con_hilos\practicando_con_hilos\bin\Debug\net10.0\practicando_con_hilos.deps.json
+C:\Users\marcorus1807\Documents\GitHub\practicando_con_hilos\practicando_con_hilos\practicando_con_hilos\bin\Debug\net10.0\practicando_con_hilos.runtimeconfig.json
+C:\Users\marcorus1807\Documents\GitHub\practicando_con_hilos\practicando_con_hilos\practicando_con_hilos\bin\Debug\net10.0\practicando_con_hilos.runtimeconfig.dev.json
+C:\Users\marcorus1807\Documents\GitHub\practicando_con_hilos\practicando_con_hilos\practicando_con_hilos\bin\Debug\net10.0\practicando_con_hilos.dll
+C:\Users\marcorus1807\Documents\GitHub\practicando_con_hilos\practicando_con_hilos\practicando_con_hilos\bin\Debug\net10.0\practicando_con_hilos.pdb
+C:\Users\marcorus1807\Documents\GitHub\practicando_con_hilos\practicando_con_hilos\practicando_con_hilos\obj\Debug\net10.0\practicando_con_hilos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\marcorus1807\Documents\GitHub\practicando_con_hilos\practicando_con_hilos\practicando_con_hilos\obj\Debug\net10.0\practicando_con_hilos.AssemblyInfoInputs.cache
+C:\Users\marcorus1807\Documents\GitHub\practicando_con_hilos\practicando_con_hilos\practicando_con_hilos\obj\Debug\net10.0\practicando_con_hilos.AssemblyInfo.cs
+C:\Users\marcorus1807\Documents\GitHub\practicando_con_hilos\practicando_con_hilos\practicando_con_hilos\obj\Debug\net10.0\practicando_con_hilos.csproj.CoreCompileInputs.cache
+C:\Users\marcorus1807\Documents\GitHub\practicando_con_hilos\practicando_con_hilos\practicando_con_hilos\obj\Debug\net10.0\practicando_con_hilos.sourcelink.json
+C:\Users\marcorus1807\Documents\GitHub\practicando_con_hilos\practicando_con_hilos\practicando_con_hilos\obj\Debug\net10.0\practicando_con_hilos.dll
+C:\Users\marcorus1807\Documents\GitHub\practicando_con_hilos\practicando_con_hilos\practicando_con_hilos\obj\Debug\net10.0\refint\practicando_con_hilos.dll
+C:\Users\marcorus1807\Documents\GitHub\practicando_con_hilos\practicando_con_hilos\practicando_con_hilos\obj\Debug\net10.0\practicando_con_hilos.pdb
+C:\Users\marcorus1807\Documents\GitHub\practicando_con_hilos\practicando_con_hilos\practicando_con_hilos\obj\Debug\net10.0\practicando_con_hilos.genruntimeconfig.cache
+C:\Users\marcorus1807\Documents\GitHub\practicando_con_hilos\practicando_con_hilos\practicando_con_hilos\obj\Debug\net10.0\ref\practicando_con_hilos.dll
+C:\Users\marcorus1807\Documents\GitHub\practicando_con_hilos\practicando_con_hilos\practicando_con_hilos\obj\Debug\net10.0\practica.9DA03D01.Up2Date
