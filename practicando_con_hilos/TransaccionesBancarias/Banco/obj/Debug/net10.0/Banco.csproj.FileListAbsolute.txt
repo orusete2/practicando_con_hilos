@@ -1,0 +1,17 @@
+C:\Users\marcorus1807\Documents\GitHub\practicando_con_hilos\practicando_con_hilos\TransaccionesBancarias\Banco\bin\Debug\net10.0\Banco.exe
+C:\Users\marcorus1807\Documents\GitHub\practicando_con_hilos\practicando_con_hilos\TransaccionesBancarias\Banco\bin\Debug\net10.0\Banco.deps.json
+C:\Users\marcorus1807\Documents\GitHub\practicando_con_hilos\practicando_con_hilos\TransaccionesBancarias\Banco\bin\Debug\net10.0\Banco.runtimeconfig.json
+C:\Users\marcorus1807\Documents\GitHub\practicando_con_hilos\practicando_con_hilos\TransaccionesBancarias\Banco\bin\Debug\net10.0\Banco.runtimeconfig.dev.json
+C:\Users\marcorus1807\Documents\GitHub\practicando_con_hilos\practicando_con_hilos\TransaccionesBancarias\Banco\bin\Debug\net10.0\Banco.dll
+C:\Users\marcorus1807\Documents\GitHub\practicando_con_hilos\practicando_con_hilos\TransaccionesBancarias\Banco\bin\Debug\net10.0\Banco.pdb
+C:\Users\marcorus1807\Documents\GitHub\practicando_con_hilos\practicando_con_hilos\TransaccionesBancarias\Banco\obj\Debug\net10.0\Banco.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\marcorus1807\Documents\GitHub\practicando_con_hilos\practicando_con_hilos\TransaccionesBancarias\Banco\obj\Debug\net10.0\Banco.AssemblyInfoInputs.cache
+C:\Users\marcorus1807\Documents\GitHub\practicando_con_hilos\practicando_con_hilos\TransaccionesBancarias\Banco\obj\Debug\net10.0\Banco.AssemblyInfo.cs
+C:\Users\marcorus1807\Documents\GitHub\practicando_con_hilos\practicando_con_hilos\TransaccionesBancarias\Banco\obj\Debug\net10.0\Banco.csproj.CoreCompileInputs.cache
+C:\Users\marcorus1807\Documents\GitHub\practicando_con_hilos\practicando_con_hilos\TransaccionesBancarias\Banco\obj\Debug\net10.0\Banco.sourcelink.json
+C:\Users\marcorus1807\Documents\GitHub\practicando_con_hilos\practicando_con_hilos\TransaccionesBancarias\Banco\obj\Debug\net10.0\Banco.dll
+C:\Users\marcorus1807\Documents\GitHub\practicando_con_hilos\practicando_con_hilos\TransaccionesBancarias\Banco\obj\Debug\net10.0\refint\Banco.dll
+C:\Users\marcorus1807\Documents\GitHub\practicando_con_hilos\practicando_con_hilos\TransaccionesBancarias\Banco\obj\Debug\net10.0\Banco.pdb
+C:\Users\marcorus1807\Documents\GitHub\practicando_con_hilos\practicando_con_hilos\TransaccionesBancarias\Banco\obj\Debug\net10.0\Banco.genruntimeconfig.cache
+C:\Users\marcorus1807\Documents\GitHub\practicando_con_hilos\practicando_con_hilos\TransaccionesBancarias\Banco\obj\Debug\net10.0\ref\Banco.dll
+C:\Users\marcorus1807\Documents\GitHub\practicando_con_hilos\practicando_con_hilos\TransaccionesBancarias\Banco\obj\Debug\net10.0\Banco.csproj.Up2Date
